@@ -1,0 +1,321 @@
+{
+  "answer": "For Bayview Medical Center ICU night on 2026-08-14 (SH-7781): 3 eligible / 5 blocked.\nRAG policy rules applied: base_unit_requirements:ICU, block_expired:ACLS, high_risk_days:7, incident_block_threshold:2, medium_risk_days:14, required:RN_LICENSE\nTop eligible candidates:\n- Dr. Maya Chen (score 100.0, risk medium). Warnings: ACLS expires in 10 days \u2014 medium risk\n- Samira Okonkwo (score 100.0, risk low).\n- Priya Nair (score 100.0, risk medium). Warnings: Specialty preferred is ICU; candidate is ED\nPolicy context used: ICU Agency Staffing Requirements, ICU Escalation and Incident Policy, ED Agency Requirements",
+  "intent": "shift_staffing",
+  "facility_id": "FAC-2001",
+  "shift_id": "SH-7781",
+  "candidates": [
+    {
+      "clinician_id": "CLN-1001",
+      "name": "Dr. Maya Chen",
+      "role": "RN",
+      "specialty": "ICU",
+      "score": 100.0,
+      "risk": "medium",
+      "blockers": [],
+      "warnings": [
+        "ACLS expires in 10 days \u2014 medium risk"
+      ],
+      "strengths": [
+        "Exact specialty match: ICU",
+        "Preferred shift aligns (night)",
+        "8 years experience",
+        "Policy rules applied: base_unit_requirements:ICU, required:RN_LICENSE, block_expired:ACLS, medium_risk_days:14, high_risk_days:7, incident_block_threshold:2, tb_validity_check"
+      ],
+      "eligible": true,
+      "credential_risks": [
+        "ACLS: medium"
+      ]
+    },
+    {
+      "clinician_id": "CLN-1003",
+      "name": "Samira Okonkwo",
+      "role": "RN",
+      "specialty": "ICU",
+      "score": 100.0,
+      "risk": "low",
+      "blockers": [],
+      "warnings": [],
+      "strengths": [
+        "Exact specialty match: ICU",
+        "Preferred shift aligns (night)",
+        "11 years experience",
+        "Policy rules applied: base_unit_requirements:ICU, required:RN_LICENSE, block_expired:ACLS, medium_risk_days:14, high_risk_days:7, incident_block_threshold:2, tb_validity_check"
+      ],
+      "eligible": true,
+      "credential_risks": []
+    },
+    {
+      "clinician_id": "CLN-1005",
+      "name": "Priya Nair",
+      "role": "RN",
+      "specialty": "ED",
+      "score": 100.0,
+      "risk": "medium",
+      "blockers": [],
+      "warnings": [
+        "Specialty preferred is ICU; candidate is ED"
+      ],
+      "strengths": [
+        "7 years experience",
+        "Policy rules applied: base_unit_requirements:ICU, required:RN_LICENSE, block_expired:ACLS, medium_risk_days:14, high_risk_days:7, incident_block_threshold:2, tb_validity_check"
+      ],
+      "eligible": true,
+      "credential_risks": []
+    },
+    {
+      "clinician_id": "CLN-1006",
+      "name": "Chris Nguyen",
+      "role": "RN",
+      "specialty": "ICU",
+      "score": 81.0,
+      "risk": "blocked",
+      "blockers": [
+        "Missing CA license / privilege"
+      ],
+      "warnings": [],
+      "strengths": [
+        "Exact specialty match: ICU",
+        "Preferred shift aligns (night)"
+      ],
+      "eligible": false,
+      "credential_risks": []
+    },
+    {
+      "clinician_id": "CLN-1007",
+      "name": "Elena Vasquez",
+      "role": "RN",
+      "specialty": "ICU",
+      "score": 80.6,
+      "risk": "blocked",
+      "blockers": [
+        "Not available on 2026-08-14"
+      ],
+      "warnings": [
+        "TB test expires in 6 days \u2014 policy requires validity through assignment / \u22657d"
+      ],
+      "strengths": [
+        "Exact specialty match: ICU",
+        "Preferred shift aligns (night)",
+        "9 years experience"
+      ],
+      "eligible": false,
+      "credential_risks": [
+        "TB_TEST: high"
+      ]
+    },
+    {
+      "clinician_id": "CLN-1004",
+      "name": "Alex Rivera",
+      "role": "LPN",
+      "specialty": "Med-Surg",
+      "score": 29.6,
+      "risk": "blocked",
+      "blockers": [
+        "Role mismatch: needs RN, candidate is LPN",
+        "Missing required credential: ACLS"
+      ],
+      "warnings": [
+        "Specialty preferred is ICU; candidate is Med-Surg"
+      ],
+      "strengths": [
+        "6 years experience"
+      ],
+      "eligible": false,
+      "credential_risks": []
+    },
+    {
+      "clinician_id": "CLN-1008",
+      "name": "Marcus Webb",
+      "role": "RN",
+      "specialty": "Telemetry",
+      "score": 28.8,
+      "risk": "blocked",
+      "blockers": [
+        "Not available on 2026-08-14",
+        "2 incidents in last 12 months \u2014 manager approval required (policy threshold 2)"
+      ],
+      "warnings": [
+        "Specialty preferred is ICU; candidate is Telemetry"
+      ],
+      "strengths": [
+        "5 years experience"
+      ],
+      "eligible": false,
+      "credential_risks": []
+    },
+    {
+      "clinician_id": "CLN-1002",
+      "name": "Jordan Blake",
+      "role": "RN",
+      "specialty": "Med-Surg",
+      "score": 9.2,
+      "risk": "blocked",
+      "blockers": [
+        "Not available on 2026-08-14",
+        "ACLS expired on 2025-12-01"
+      ],
+      "warnings": [
+        "Specialty preferred is ICU; candidate is Med-Surg",
+        "1 incident in last 12 months \u2014 disclose per policy",
+        "RN_LICENSE expires in 8 days \u2014 renewal confirmation required"
+      ],
+      "strengths": [],
+      "eligible": false,
+      "credential_risks": [
+        "ACLS: expired",
+        "RN_LICENSE: medium"
+      ]
+    }
+  ],
+  "outreach": [
+    {
+      "clinician_id": "CLN-1001",
+      "clinician_name": "Dr. Maya Chen",
+      "channel": "sms",
+      "subject": null,
+      "body": "Hi Dr., we have an open night ICU shift at Bayview Medical Center on 2026-08-14. Your ICU background looks like a fit. Please confirm: ACLS expires in 10 days \u2014 medium risk. Can you reply within 2 hours if available?",
+      "grounded_facts": [
+        "facility=Bayview Medical Center",
+        "unit=ICU",
+        "date=2026-08-14",
+        "shift=night",
+        "clinician=Dr. Maya Chen",
+        "specialty=ICU",
+        "ask=ACLS expires in 10 days \u2014 medium risk"
+      ]
+    },
+    {
+      "clinician_id": "CLN-1003",
+      "clinician_name": "Samira Okonkwo",
+      "channel": "sms",
+      "subject": null,
+      "body": "Hi Samira, we have an open night ICU shift at Bayview Medical Center on 2026-08-14. Your ICU background looks like a fit. Can you reply within 2 hours if available?",
+      "grounded_facts": [
+        "facility=Bayview Medical Center",
+        "unit=ICU",
+        "date=2026-08-14",
+        "shift=night",
+        "clinician=Samira Okonkwo",
+        "specialty=ICU"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "doc_id": "DOC-ICU-CA-01",
+      "title": "ICU Agency Staffing Requirements",
+      "facility_name": "Bayview Medical Center",
+      "score": 0.6346,
+      "snippet": "Bayview Medical Center ICU requires an active California RN license for all agency staff. Mandatory credentials: BLS, ACLS, and current COVID vaccination record. Minimum 2 years ICU experience preferred; 1 year accepted\u2026"
+    },
+    {
+      "doc_id": "DOC-ICU-CA-02",
+      "title": "ICU Escalation and Incident Policy",
+      "facility_name": "Bayview Medical Center",
+      "score": 0.5986,
+      "snippet": "Any clinician with 2 or more documented incidents in the past 12 months requires manager approval before ICU placement. Medication and documentation incidents must be disclosed to the charge nurse. Missing NIHSS is accep\u2026"
+    },
+    {
+      "doc_id": "DOC-ED-CA-01",
+      "title": "ED Agency Requirements",
+      "facility_name": "Pacific Emergency Center",
+      "score": 0.1633,
+      "snippet": "Pacific Emergency Center requires California RN license, BLS, ACLS, and PALS. ED specialty experience preferred; ICU cross-coverage allowed with ED charge approval. COVID vaccination required. TB test must not expire wit\u2026"
+    }
+  ],
+  "tool_trace": [
+    {
+      "step": 1,
+      "tool": "get_facility_shift",
+      "arguments": {
+        "facility_id": null,
+        "shift_id": null,
+        "query": "Fill Bayview ICU night shift on Aug 14 \u2014 who is eligible and draft outreach"
+      },
+      "result_summary": "Bayview Medical Center / SH-7781 2026-08-14 night",
+      "ok": true,
+      "latency_ms": 0
+    },
+    {
+      "step": 2,
+      "tool": "retrieve_policies",
+      "arguments": {
+        "query": "Bayview Medical Center ICU credential requirements RN ICU license expiry ACLS incidents",
+        "facility_id": "FAC-2001",
+        "top_k": 3
+      },
+      "result_summary": "Retrieved 3 policy snippets",
+      "ok": true,
+      "latency_ms": 0
+    },
+    {
+      "step": 3,
+      "tool": "evaluate_candidates",
+      "arguments": {
+        "facility_id": "FAC-2001",
+        "shift_id": "SH-7781",
+        "policy_hints": [
+          "Bayview Medical Center ICU requires an active California RN license for all agency staff. Mandatory credentials: BLS, ACLS, and current COVID vaccination record. Minimum 2 years ICU experience preferred; 1 year accepted with float ICU orientation. Night shift clinicians must have prior night ICU experience. TB test must be valid through the assignment end date. Clinicians with expired ACLS are not eligible for ICU posting. License expiration within 14 days of shift start requires documented renewal confirmation before confirmation of assignment.",
+          "Any clinician with 2 or more documented incidents in the past 12 months requires manager approval before ICU placement. Medication and documentation incidents must be disclosed to the charge nurse. Missing NIHSS is acceptable for general ICU but preferred for neuro ICU float.",
+          "Pacific Emergency Center requires California RN license, BLS, ACLS, and PALS. ED specialty experience preferred; ICU cross-coverage allowed with ED charge approval. COVID vaccination required. TB test must not expire within 7 days of shift start. Candidates with recent incidents need case-by-case review."
+        ]
+      },
+      "result_summary": "Eligible 3, blocked 5",
+      "ok": true,
+      "latency_ms": 2
+    },
+    {
+      "step": 4,
+      "tool": "draft_outreach",
+      "arguments": {
+        "clinician_id": "CLN-1001",
+        "facility_id": "FAC-2001",
+        "shift_id": "SH-7781",
+        "missing_asks": [
+          "ACLS expires in 10 days \u2014 medium risk"
+        ],
+        "channel": "sms"
+      },
+      "result_summary": "Drafted outreach for Dr. Maya Chen",
+      "ok": true,
+      "latency_ms": 0
+    },
+    {
+      "step": 5,
+      "tool": "draft_outreach",
+      "arguments": {
+        "clinician_id": "CLN-1003",
+        "facility_id": "FAC-2001",
+        "shift_id": "SH-7781",
+        "missing_asks": [],
+        "channel": "sms"
+      },
+      "result_summary": "Drafted outreach for Samira Okonkwo",
+      "ok": true,
+      "latency_ms": 0
+    }
+  ],
+  "reliability": {
+    "grounded": true,
+    "validation": "pydantic_structured_outputs",
+    "hallucination_mitigation": "eligibility_computed_in_tools",
+    "retry": "tool_single_retry_plus_llm_fallback_path",
+    "context_filtering": "facility_scoped_policy_retrieval",
+    "retrieval_backend": "hash_embeddings",
+    "memory": "session_facility_shift_and_turn_history",
+    "answer_grounding": "checked_against_tool_entities",
+    "ungrounded_mentions": [],
+    "rewritten": false,
+    "known_clinicians": [
+      "Alex Rivera",
+      "Chris Nguyen",
+      "Dr. Maya Chen",
+      "Elena Vasquez",
+      "Jordan Blake",
+      "Marcus Webb",
+      "Priya Nair",
+      "Samira Okonkwo"
+    ]
+  },
+  "mode": "deterministic"
+}

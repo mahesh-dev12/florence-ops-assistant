@@ -1,0 +1,156 @@
+[
+  {
+    "id": "CLN-1001",
+    "name": "Dr. Maya Chen",
+    "role": "RN",
+    "specialty": "ICU",
+    "years_experience": 8,
+    "states_licensed": ["CA", "NV"],
+    "credentials": [
+      {"type": "RN_LICENSE", "state": "CA", "expires_on": "2026-09-15", "status": "active"},
+      {"type": "BLS", "expires_on": "2026-11-01", "status": "active"},
+      {"type": "ACLS", "expires_on": "2026-08-20", "status": "active"},
+      {"type": "COVID_VACCINE", "expires_on": "2027-01-01", "status": "active"}
+    ],
+    "availability": ["2026-08-12", "2026-08-13", "2026-08-14", "2026-08-15"],
+    "preferred_shift": "night",
+    "rating": 4.8,
+    "incidents_last_12mo": 0,
+    "notes": "Strong ICU float experience; reliable for last-minute coverage."
+  },
+  {
+    "id": "CLN-1002",
+    "name": "Jordan Blake",
+    "role": "RN",
+    "specialty": "Med-Surg",
+    "years_experience": 4,
+    "states_licensed": ["CA"],
+    "credentials": [
+      {"type": "RN_LICENSE", "state": "CA", "expires_on": "2026-08-18", "status": "active"},
+      {"type": "BLS", "expires_on": "2026-12-01", "status": "active"},
+      {"type": "ACLS", "expires_on": "2025-12-01", "status": "expired"},
+      {"type": "COVID_VACCINE", "expires_on": "2026-10-01", "status": "active"}
+    ],
+    "availability": ["2026-08-12", "2026-08-13", "2026-08-16"],
+    "preferred_shift": "day",
+    "rating": 4.4,
+    "incidents_last_12mo": 1,
+    "notes": "License renews within 14 days; ACLS currently expired."
+  },
+  {
+    "id": "CLN-1003",
+    "name": "Samira Okonkwo",
+    "role": "RN",
+    "specialty": "ICU",
+    "years_experience": 11,
+    "states_licensed": ["CA", "OR", "WA"],
+    "credentials": [
+      {"type": "RN_LICENSE", "state": "CA", "expires_on": "2027-03-01", "status": "active"},
+      {"type": "BLS", "expires_on": "2027-02-01", "status": "active"},
+      {"type": "ACLS", "expires_on": "2027-02-01", "status": "active"},
+      {"type": "NIHSS", "expires_on": "2026-12-15", "status": "active"},
+      {"type": "COVID_VACCINE", "expires_on": "2027-05-01", "status": "active"}
+    ],
+    "availability": ["2026-08-12", "2026-08-14", "2026-08-15", "2026-08-17"],
+    "preferred_shift": "night",
+    "rating": 4.9,
+    "incidents_last_12mo": 0,
+    "notes": "Travel ICU specialist; NIHSS certified."
+  },
+  {
+    "id": "CLN-1004",
+    "name": "Alex Rivera",
+    "role": "LPN",
+    "specialty": "Med-Surg",
+    "years_experience": 6,
+    "states_licensed": ["CA"],
+    "credentials": [
+      {"type": "LPN_LICENSE", "state": "CA", "expires_on": "2026-10-01", "status": "active"},
+      {"type": "BLS", "expires_on": "2026-09-01", "status": "active"},
+      {"type": "COVID_VACCINE", "expires_on": "2026-11-01", "status": "active"}
+    ],
+    "availability": ["2026-08-12", "2026-08-13", "2026-08-14"],
+    "preferred_shift": "day",
+    "rating": 4.2,
+    "incidents_last_12mo": 0,
+    "notes": "LPN — not eligible for RN-only ICU postings."
+  },
+  {
+    "id": "CLN-1005",
+    "name": "Priya Nair",
+    "role": "RN",
+    "specialty": "ED",
+    "years_experience": 7,
+    "states_licensed": ["CA", "AZ"],
+    "credentials": [
+      {"type": "RN_LICENSE", "state": "CA", "expires_on": "2026-12-01", "status": "active"},
+      {"type": "BLS", "expires_on": "2027-01-15", "status": "active"},
+      {"type": "ACLS", "expires_on": "2026-09-30", "status": "active"},
+      {"type": "PALS", "expires_on": "2026-10-10", "status": "active"},
+      {"type": "COVID_VACCINE", "expires_on": "2026-08-25", "status": "active"}
+    ],
+    "availability": ["2026-08-13", "2026-08-14", "2026-08-15"],
+    "preferred_shift": "evening",
+    "rating": 4.6,
+    "incidents_last_12mo": 0,
+    "notes": "ED-focused; can cross-cover ICU with orientation."
+  },
+  {
+    "id": "CLN-1006",
+    "name": "Chris Nguyen",
+    "role": "RN",
+    "specialty": "ICU",
+    "years_experience": 3,
+    "states_licensed": ["NV"],
+    "credentials": [
+      {"type": "RN_LICENSE", "state": "NV", "expires_on": "2027-01-01", "status": "active"},
+      {"type": "BLS", "expires_on": "2026-11-01", "status": "active"},
+      {"type": "ACLS", "expires_on": "2026-11-01", "status": "active"},
+      {"type": "COVID_VACCINE", "expires_on": "2027-02-01", "status": "active"}
+    ],
+    "availability": ["2026-08-12", "2026-08-13", "2026-08-14", "2026-08-15"],
+    "preferred_shift": "night",
+    "rating": 4.5,
+    "incidents_last_12mo": 0,
+    "notes": "Strong clinician but no CA license — blocked for CA facilities."
+  },
+  {
+    "id": "CLN-1007",
+    "name": "Elena Vasquez",
+    "role": "RN",
+    "specialty": "ICU",
+    "years_experience": 9,
+    "states_licensed": ["CA"],
+    "credentials": [
+      {"type": "RN_LICENSE", "state": "CA", "expires_on": "2027-06-01", "status": "active"},
+      {"type": "BLS", "expires_on": "2027-03-01", "status": "active"},
+      {"type": "ACLS", "expires_on": "2027-03-01", "status": "active"},
+      {"type": "TB_TEST", "expires_on": "2026-08-16", "status": "active"},
+      {"type": "COVID_VACCINE", "expires_on": "2027-01-01", "status": "active"}
+    ],
+    "availability": ["2026-08-12", "2026-08-15", "2026-08-16"],
+    "preferred_shift": "night",
+    "rating": 4.7,
+    "incidents_last_12mo": 0,
+    "notes": "TB test expires in under 7 days — facility may require renewal before start."
+  },
+  {
+    "id": "CLN-1008",
+    "name": "Marcus Webb",
+    "role": "RN",
+    "specialty": "Telemetry",
+    "years_experience": 5,
+    "states_licensed": ["CA"],
+    "credentials": [
+      {"type": "RN_LICENSE", "state": "CA", "expires_on": "2026-11-20", "status": "active"},
+      {"type": "BLS", "expires_on": "2026-10-01", "status": "active"},
+      {"type": "ACLS", "expires_on": "2026-10-01", "status": "active"},
+      {"type": "COVID_VACCINE", "expires_on": "2026-09-01", "status": "active"}
+    ],
+    "availability": ["2026-08-12", "2026-08-13"],
+    "preferred_shift": "day",
+    "rating": 4.1,
+    "incidents_last_12mo": 2,
+    "notes": "Two recent documentation incidents; manager review recommended."
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "DOC-ICU-CA-01",
+    "facility_id": "FAC-2001",
+    "facility_name": "Bayview Medical Center",
+    "title": "ICU Agency Staffing Requirements",
+    "category": "credentialing",
+    "text": "Bayview Medical Center ICU requires an active California RN license for all agency staff. Mandatory credentials: BLS, ACLS, and current COVID vaccination record. Minimum 2 years ICU experience preferred; 1 year accepted with float ICU orientation. Night shift clinicians must have prior night ICU experience. TB test must be valid through the assignment end date. Clinicians with expired ACLS are not eligible for ICU posting. License expiration within 14 days of shift start requires documented renewal confirmation before confirmation of assignment."
+  },
+  {
+    "id": "DOC-ICU-CA-02",
+    "facility_id": "FAC-2001",
+    "facility_name": "Bayview Medical Center",
+    "title": "ICU Escalation and Incident Policy",
+    "category": "safety",
+    "text": "Any clinician with 2 or more documented incidents in the past 12 months requires manager approval before ICU placement. Medication and documentation incidents must be disclosed to the charge nurse. Missing NIHSS is acceptable for general ICU but preferred for neuro ICU float."
+  },
+  {
+    "id": "DOC-MS-CA-01",
+    "facility_id": "FAC-2002",
+    "facility_name": "Harborview Community Hospital",
+    "title": "Med-Surg Staffing Requirements",
+    "category": "credentialing",
+    "text": "Harborview Med-Surg requires California RN license, BLS, and COVID vaccination. ACLS is preferred but not mandatory for day shift Med-Surg. Minimum 1 year acute care experience. LPNs are not accepted for RN-budgeted shifts. License must remain valid for at least 30 days beyond the shift date unless renewal receipt is on file."
+  },
+  {
+    "id": "DOC-MS-CA-02",
+    "facility_id": "FAC-2002",
+    "facility_name": "Harborview Community Hospital",
+    "title": "Med-Surg Scheduling Notes",
+    "category": "operations",
+    "text": "Day shift starts 07:00. Float pool clinicians with ICU background may cover Med-Surg. Prefer candidates available for consecutive day coverage when possible."
+  },
+  {
+    "id": "DOC-ED-CA-01",
+    "facility_id": "FAC-2003",
+    "facility_name": "Pacific Emergency Center",
+    "title": "ED Agency Requirements",
+    "category": "credentialing",
+    "text": "Pacific Emergency Center requires California RN license, BLS, ACLS, and PALS. ED specialty experience preferred; ICU cross-coverage allowed with ED charge approval. COVID vaccination required. TB test must not expire within 7 days of shift start. Candidates with recent incidents need case-by-case review."
+  },
+  {
+    "id": "DOC-ED-CA-02",
+    "facility_id": "FAC-2003",
+    "facility_name": "Pacific Emergency Center",
+    "title": "ED Outreach Guidance",
+    "category": "operations",
+    "text": "When drafting outreach, confirm evening availability, PALS currency, and willingness for high-acuity triage support. Ask candidates to reply within 2 hours for same-week openings."
+  },
+  {
+    "id": "DOC-GEN-01",
+    "facility_id": null,
+    "facility_name": "Network-wide",
+    "title": "Network Credential Expiry Rules",
+    "category": "credentialing",
+    "text": "Across all network facilities: expired credentials block placement. Credentials expiring within 7 days are flagged as high risk. Credentials expiring within 14 days are flagged as medium risk and require renewal confirmation. Out-of-state licenses do not satisfy in-state facility requirements unless compact privilege is explicitly documented."
+  },
+  {
+    "id": "DOC-GEN-02",
+    "facility_id": null,
+    "facility_name": "Network-wide",
+    "title": "Outreach Tone Guidelines",
+    "category": "operations",
+    "text": "Outreach messages should be concise, professional, and specific: include facility, unit, date, shift, and any missing credential asks. Do not invent credentials or claim a candidate is cleared if tools show blockers."
+  }
+]

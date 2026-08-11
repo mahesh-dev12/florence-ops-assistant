@@ -1,0 +1,53 @@
+[
+  {
+    "id": "FAC-2001",
+    "name": "Bayview Medical Center",
+    "city": "San Francisco",
+    "state": "CA",
+    "unit": "ICU",
+    "shift_needs": [
+      {
+        "shift_id": "SH-7781",
+        "date": "2026-08-14",
+        "shift": "night",
+        "role_required": "RN",
+        "specialty_preferred": "ICU",
+        "openings": 2
+      }
+    ]
+  },
+  {
+    "id": "FAC-2002",
+    "name": "Harborview Community Hospital",
+    "city": "Oakland",
+    "state": "CA",
+    "unit": "Med-Surg",
+    "shift_needs": [
+      {
+        "shift_id": "SH-7782",
+        "date": "2026-08-13",
+        "shift": "day",
+        "role_required": "RN",
+        "specialty_preferred": "Med-Surg",
+        "openings": 1
+      }
+    ]
+  },
+  {
+    "id": "FAC-2003",
+    "name": "Pacific Emergency Center",
+    "city": "San Jose",
+    "state": "CA",
+    "unit": "ED",
+    "shift_needs": [
+      {
+        "shift_id": "SH-7783",
+        "date": "2026-08-15",
+        "shift": "evening",
+        "role_required": "RN",
+        "specialty_preferred": "ED",
+        "openings": 1
+      }
+    ]
+  }
+]
